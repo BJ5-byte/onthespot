@@ -1,6 +1,6 @@
 flask>=3.1.0
 flask-login>=0.6.3
-librespot @ git+https://github.com/justin025/librespot-python.git
+librespot @ git+https://github.com/BJ5-byte/librespot-python.git@4e70bc40b7a64f522a90c9e9026326ffa9d1580c
 m3u8>=6.0.0
 music-tag>=0.4.3
 mutagen>=1.47.0
